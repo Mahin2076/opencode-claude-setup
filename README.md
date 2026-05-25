@@ -52,26 +52,8 @@ A living spec file that tracks current state, what's left to do, and a log of co
 │   └── CLAUDE.md             # Claude Code role instructions (copy to project root)
 ├── .opencode/
 │   └── spec.md               # Living spec / task log
-├── .factory/
-│   └── settings.json         # Factory plugin config
-├── index.js                  # Demo Express + JWT app (built using this workflow)
-├── auth.test.js              # Jest tests for the demo app
-└── package.json
-```
-
-## Demo app
-
-`index.js` is a small Express server built as a proof-of-concept using this workflow. It has:
-
-- `GET /hello` — public route
-- `GET /goodbye` — public route  
-- `POST /login` — returns a JWT on valid credentials
-- `GET /protected` — requires a valid Bearer token
-
-```bash
-npm install
-node index.js          # runs on port 3000
-npm test               # runs the Jest auth test suite
+└── .factory/
+    └── settings.json         # Factory plugin config
 ```
 
 ## Setup for a new project
